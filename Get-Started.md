@@ -1,6 +1,6 @@
 Get Started
 ---
-### Simple run in localhost
+### localhost
 1. Edit the config.php inside folder "reSlim-ui-boilerplate/src/app"<br>
     $config['title'] = 'reSlim UI';<br>
     $config['keyword'] = 'Backend, Rest, API, UI';<br>
