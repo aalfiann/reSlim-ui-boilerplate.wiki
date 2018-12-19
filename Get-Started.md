@@ -26,7 +26,7 @@ Get Started
 3. The **assets** folder is very big, if you don't want to upload the **assets** then you can use the DNS version >> **https://rawgit.com/aalfiann/reSlim-ui-boilerplate/master/src/assets**  
 Just edit the config.php and find $config['assetspath'].  
 Example:  
-$config['assetspath'] = "https://rawgit.com/aalfiann/reSlim-ui-boilerplate/master/src/assets";
+$config['assetspath'] = "https://cdn.jsdelivr.net/gh/aalfiann/reSlim-ui-boilerplate@master/src/assets";
 4. You can login with default superuser account:  
     Username : reslim  
     Password : reslim
