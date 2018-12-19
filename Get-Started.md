@@ -23,7 +23,7 @@ Get Started
 ### Upload to online server
 1. Go to **reSlim-ui-boilerplate/src**
 2. Upload the **app** and **assets** folder to your server online
-3. The **assets** folder is very big, if you don't want to upload the **assets** then you can use the DNS version >> **https://rawgit.com/aalfiann/reSlim-ui-boilerplate/master/src/assets**  
+3. The **assets** folder is very big, if you don't want to upload the **assets** then you can use the DNS version >> **https://cdn.jsdelivr.net/gh/aalfiann/reSlim-ui-boilerplate@master/src/assets**  
 Just edit the config.php and find $config['assetspath'].  
 Example:  
 $config['assetspath'] = "https://cdn.jsdelivr.net/gh/aalfiann/reSlim-ui-boilerplate@master/src/assets";
